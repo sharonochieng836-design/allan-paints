@@ -8,7 +8,7 @@ export const brand = {
 };
 
 export const services = [
-  { slug: "interior-painting", title: "Interior painting", text: "Careful preparation and considered colour for welcoming rooms.", image: "/images/photo 5.jpeg" },
+  { slug: "interior-painting", title: "Interior painting", text: "Careful preparation and considered colour for welcoming rooms.", image: "/images/paint 1.jpeg" },
   { slug: "exterior-painting", title: "Exterior painting", text: "A fresh, durable finish for the outside of your property.", image: "/images/photo 1.jpeg" },
   { slug: "residential-painting", title: "Residential painting", text: "Painting and finishing shaped around the way you live.", image: "/images/paint 5.jpeg" },
   { slug: "commercial-painting", title: "Commercial painting", text: "Neat painting services for business and shared spaces.", image: "/images/photo 4.jpeg" },
