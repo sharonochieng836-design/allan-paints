@@ -28,28 +28,25 @@ export const projects = [
   { id: "room-finish", title: "Room finish", category: "Interior", image: "/images/paint 8.jpeg", description: "An interior in progress, shown as photographed." },
   { id: "entry-woodwork", title: "Entry woodwork", category: "Woodwork", image: "/images/paint 2.jpeg", description: "Door and frame details from the supplied photographs." },
   { id: "ceiling-detail", title: "Ceiling detail", category: "Interior", image: "/images/paint 4.jpeg", description: "Ceiling and wall junction details in an interior." },
-  { id: "exterior-facade", title: "Exterior facade", category: "Exterior", image: "/images/photo 1.jpeg", description: "Exterior facade work captured during an on-site project." },
-  { id: "site-preparation", title: "Site preparation", category: "Exterior", image: "/images/photo 2.jpeg", description: "Exterior preparation and access setup captured on site." },
-  { id: "window-detail", title: "Window detail", category: "Exterior", image: "/images/photo 3.jpeg", description: "Exterior finishing work around an upper-level window." },
-  { id: "upper-level-work", title: "Upper-level work", category: "Exterior", image: "/images/photo 4.jpeg", description: "Exterior painting work carried out at height." },
-  { id: "surface-finishing", title: "Surface finishing", category: "Exterior", image: "/images/photo 5.jpeg", description: "Exterior wall surface and finishing work in progress." },
 ];
 
+export const wallMasterGallery = {
+  title: "Wall Master",
+  description: "A collection of the latest Wall Master project photos and videos.",
+  photos: [
+    { id: "wall-master-photo-1", title: "Wall Master — Photo 1", image: "/images/photo 1.jpeg", alt: "Exterior wall project with a painter working from scaffolding" },
+    { id: "wall-master-photo-2", title: "Wall Master — Photo 2", image: "/images/photo 2.jpeg", alt: "Painter working on an exterior wall from scaffolding" },
+    { id: "wall-master-photo-3", title: "Wall Master — Photo 3", image: "/images/photo 3.jpeg", alt: "Close view of exterior wall finishing and window detail" },
+    { id: "wall-master-photo-4", title: "Wall Master — Photo 4", image: "/images/photo 4.jpeg", alt: "Exterior building wall and upper-level painting work" },
+    { id: "wall-master-photo-5", title: "Wall Master — Photo 5", image: "/images/photo 5.jpeg", alt: "Freshly finished exterior wall with painting supplies on site" },
+  ],
+  videos: [
+    { id: "wall-master-video-1", title: "Wall Master — Video 1", src: "/videos/project 1.mp4", poster: "/images/photo 2.jpeg" },
+    { id: "wall-master-video-2", title: "Wall Master — Video 2", src: "/videos/project 2.mp4", poster: "/images/photo 4.jpeg" },
+  ],
+};
+
 export const videos = [
-  {
-    id: "project-one",
-    title: "Project showcase 1",
-    src: "/videos/project 1.mp4",
-    poster: "/images/photo 2.jpeg",
-    description: "On-site exterior painting and finishing footage.",
-  },
-  {
-    id: "project-two",
-    title: "Project showcase 2",
-    src: "/videos/project 2.mp4",
-    poster: "/images/photo 4.jpeg",
-    description: "On-site exterior project footage.",
-  },
   {
     id: "us-in-action",
     title: "Us in action",

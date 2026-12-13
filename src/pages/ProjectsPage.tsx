@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { projects, videos } from "../data";
+import { projects, videos, wallMasterGallery } from "../data";
 import { CallToAction, PageHero, SectionHeading } from "../components/UI";
 
 export default function ProjectsPage() {
@@ -16,6 +16,35 @@ export default function ProjectsPage() {
         image="/images/paint 6.jpeg"
         imageAlt="Living space with finished walls and ceiling details"
       />
+      <section className="section section-tinted" id="wall-master">
+        <div className="container">
+          <SectionHeading
+            eyebrow="Featured project gallery"
+            title={wallMasterGallery.title}
+            text={wallMasterGallery.description}
+          />
+          <div className="wall-master-grid">
+            {wallMasterGallery.photos.map((photo) => (
+              <article className="project-card" key={photo.id}>
+                <div className="project-card-image">
+                  <img src={photo.image} alt={photo.alt} loading="lazy" />
+                  <span className="project-category">{wallMasterGallery.title}</span>
+                </div>
+                <div className="project-card-body"><h3>{photo.title}</h3></div>
+              </article>
+            ))}
+            {wallMasterGallery.videos.map((video) => (
+              <article className="video-card" key={video.id}>
+                <video controls playsInline preload="metadata" poster={video.poster} aria-label={video.title}>
+                  <source src={video.src} type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
+                <div className="video-card-body"><h3>{video.title}</h3></div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
       <section className="section">
         <div className="container">
           <div className="project-filters" aria-label="Filter projects">

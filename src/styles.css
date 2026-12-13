@@ -710,6 +710,21 @@ p {
   gap: 34px 26px;
 }
 
+.wall-master-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 34px 26px;
+}
+
+.wall-master-grid .project-card-body {
+  min-height: 74px;
+}
+
+.wall-master-grid .video-card-body {
+  min-height: 74px;
+}
+
 .project-card-image {
   position: relative;
   aspect-ratio: 4 / 3;
@@ -1316,7 +1331,8 @@ p {
   }
 
   .service-grid,
-  .project-grid {
+  .project-grid,
+  .wall-master-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -1475,6 +1491,7 @@ p {
 
   .service-grid,
   .project-grid,
+  .wall-master-grid,
   .video-grid {
     grid-template-columns: 1fr;
   }

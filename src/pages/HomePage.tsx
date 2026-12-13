@@ -104,7 +104,7 @@ export default function HomePage() {
             eyebrow="Project gallery"
             title="Painting and finishing, up close."
             text="Interior, exterior and woodwork details captured on site."
-            action={<a className="text-link" href="#videos">Watch project videos <ArrowRight size={17} /></a>}
+            action={<Link className="text-link" to="/projects#wall-master">View the Wall Master gallery <ArrowRight size={17} /></Link>}
           />
           <div className="project-grid">
             {projects.map((project) => (
